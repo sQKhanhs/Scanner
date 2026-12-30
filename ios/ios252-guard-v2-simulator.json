@@ -1,0 +1,23 @@
+{
+  "experiment": "ios252-guard-v2",
+  "platform": "ios",
+  "execution": "desktop",
+  "runtime": "iPhone 17 simulator iOS 26.3 on Apple M3 - fresh Vision Core ML INT8 CPU queries",
+  "gallery": "Historical iOS252 - 15570 base plus 252 alternate Float16 rows - 243 anchor",
+  "strategy": "Selective parts plus consensus guard v2",
+  "counts": {
+    "development": [
+      351,
+      234,
+      307,
+      316
+    ],
+    "legacy": [
+      79,
+      35,
+      57,
+      63
+    ]
+  },
+  "steve_rank": 1
+}
