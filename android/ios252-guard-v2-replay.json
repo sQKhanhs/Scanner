@@ -1,0 +1,23 @@
+{
+  "experiment": "ios252-guard-v2",
+  "platform": "android",
+  "execution": "replay",
+  "runtime": "Saved Samsung SM-S918B INT8 queries - Kotlin desktop replay",
+  "gallery": "Historical iOS252 - 15570 base plus 252 alternate Float16 rows - 243 anchor",
+  "strategy": "Selective parts plus consensus guard v2",
+  "counts": {
+    "development": [
+      351,
+      188,
+      275,
+      293
+    ],
+    "legacy": [
+      79,
+      29,
+      56,
+      64
+    ]
+  },
+  "steve_rank": 1
+}
