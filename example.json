@@ -1,0 +1,10 @@
+{
+  "experiment": "example-only",
+  "platform": "ios",
+  "execution": "device",
+  "runtime": "example",
+  "gallery": "example",
+  "strategy": "example",
+  "counts": {"development": [10, 4, 7, 8], "legacy": [5, 1, 2, 3]},
+  "steve_rank": 2
+}

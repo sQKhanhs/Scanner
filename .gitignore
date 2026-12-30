@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/README.md
+!/TASKS.md
+!/example.json
+!/tools/
+!/tools/check.py
+!/android/
+!/ios/
+!/android/*.json
+!/ios/*.json
+!/android/.gitkeep
+!/ios/.gitkeep
